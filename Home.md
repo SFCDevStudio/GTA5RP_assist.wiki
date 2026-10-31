@@ -4,7 +4,9 @@ StateHelper — помощник для игроков GTA5RP от SFC Dev. Он
 
 [Скачать установщик](https://github.com/SFCDevStudio/GTA5RP_assist/releases/latest/download/StateHelper-Setup.exe) · [Portable](https://github.com/SFCDevStudio/GTA5RP_assist/releases/latest/download/StateHelper-Portable-win-x64.zip) · [Что нового](https://github.com/SFCDevStudio/GTA5RP_assist/releases)
 
-![Поиск законов Blaine](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/search-blaine.png)
+![Обзор StateHelper](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/overview.png)
+
+Вкладка **Обзор** собирает быстрые переходы и поиск инструментов. Если раздела нет в строке кнопок, откройте **Ещё**. Окно можно растягивать за правый нижний угол; настройки выезжают справа по шестерёнке.
 
 ## Начните за минуту
 
@@ -28,6 +30,6 @@ StateHelper — помощник для игроков GTA5RP от SFC Dev. Он
 - [Горячая клавиша, оформление и перенос данных](Settings-and-data)
 - [Решение частых проблем](FAQ)
 
-Скриншоты руководства сделаны в отдельных демонстрационных профилях StateHelper 0.12.11; страница BP обновлена для 0.12.12. В более старых версиях внешний вид может отличаться.
+Скриншоты руководства сделаны в отдельном демонстрационном профиле StateHelper **0.12.13**. В более старых версиях внешний вид может отличаться.
 
 Правила и законы ищутся в сохранённой базе без интернета. Для обновления базы, встроенной игровой Wiki и ИИ нужен интернет. StateHelper — неофициальный справочник: оригинал на форуме и решения администрации имеют приоритет.
