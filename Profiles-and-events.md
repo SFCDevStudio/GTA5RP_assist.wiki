@@ -9,7 +9,7 @@
 3. Выберите сервер и фракцию: банда, мафия, государственная фракция, неофициальная организация или юрист.
 4. Нажмите **Сохранить профиль**.
 
-![Настройки профиля](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/profiles.png)
+![Настройки профиля](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/profiles.png?v=0.12.13)
 
 ## Включить напоминания
 
@@ -24,7 +24,7 @@
 
 Сохраните изменения. Личное время заменяет официальные напоминания этого события. Возврат к официальному графику убирает личную замену.
 
-![Мероприятия выбранного профиля](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/events.png)
+![Мероприятия выбранного профиля](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/events.png?v=0.12.13)
 
 В списке есть время по МСК и местное время. Для ВЗХ роль банды или мафии влияет на подходящие дни; при наличии местного расписания используются правила сервера. Можно задать свои дни.
 
@@ -32,7 +32,7 @@
 
 Напоминание появляется поверх игры и закрывается по выбранному таймеру. Оно работает и при скрытом главном окне. Положение и время показа задаются в разделе **Уведомления**.
 
-![Настройки карточек](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/notifications.png)
+![Настройки карточек](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/notifications.png?v=0.12.13)
 
 **Расписание не подтверждает фактическое проведение события в игре.** Окна доступа к контрактам и мероприятия по заявке не означают, что событие уже началось.
 

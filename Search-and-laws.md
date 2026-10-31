@@ -8,7 +8,7 @@
 4. Введите ключевые слова: **обыск**, **оружие**, **похищение**, **MG**.
 5. Выберите результат слева. Справа появятся текст, исключения и ссылка на оригинал.
 
-![Поиск обыска в законах Blaine](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/search-blaine.png)
+![Поиск обыска в законах Blaine](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/search-blaine.png?v=0.12.13)
 
 Для точного запроса укажите номер и кодекс: **Статья 12.8 УК**, **ст. 12.8 ук**, **ПК статья 3**. Если такой статьи нет, помощник не должен подставлять соседнюю вместо неё.
 

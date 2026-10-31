@@ -4,7 +4,7 @@ StateHelper — помощник для игроков GTA5RP от SFC Dev. Он
 
 [Скачать установщик](https://github.com/SFCDevStudio/GTA5RP_assist/releases/latest/download/StateHelper-Setup.exe) · [Portable](https://github.com/SFCDevStudio/GTA5RP_assist/releases/latest/download/StateHelper-Portable-win-x64.zip) · [Что нового](https://github.com/SFCDevStudio/GTA5RP_assist/releases)
 
-![Обзор StateHelper](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/overview.png)
+![Обзор StateHelper](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/overview.png?v=0.12.13)
 
 Вкладка **Обзор** собирает быстрые переходы и поиск инструментов. Если раздела нет в строке кнопок, откройте **Ещё**. Окно можно растягивать за правый нижний угол; настройки выезжают справа по шестерёнке.
 

@@ -20,6 +20,6 @@
 
 Крестик скрывает карточку. Чтобы открыть её снова, перейдите в **Избранное → Закреплённые статьи и группы**. Названия, тексты и группы сохраняются локально.
 
-![Раздел избранного](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/favorites.png)
+![Раздел избранного](https://raw.githubusercontent.com/wiki/SFCDevStudio/GTA5RP_assist/images/favorites.png?v=0.12.13)
 
 Для переноса записей на другой компьютер используйте [файл переноса](Settings-and-data).
